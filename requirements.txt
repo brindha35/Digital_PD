@@ -1,0 +1,7 @@
+celery[redis]
+fastapi
+uvicorn
+python-multipart
+pymupdf
+python-docx
+openpyxlrequests
