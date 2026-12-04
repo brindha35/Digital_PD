@@ -1,5 +1,7 @@
+
 from bm25_search import bm25_search
 from vector_search import vector_search
+from hybrid_search import hybrid_search
 
 # 10 test questions
 test_questions = [
@@ -25,7 +27,6 @@ for number, question in enumerate(test_questions, 1):
     for i, result in enumerate(bm25_results, 1):
         print(f"\nResult {i}")
         print("Source:", result["metadata"].get("source"))
-        print("Page:", result["metadata"].get("page", "CSV"))
         print("Text:", result["text"][:250].replace("\n", " "))
 
     print("\n--- VECTOR TOP 3 ---")
@@ -34,5 +35,13 @@ for number, question in enumerate(test_questions, 1):
     for i, result in enumerate(vector_results, 1):
         print(f"\nResult {i}")
         print("Source:", result["metadata"].get("source"))
-        print("Page:", result["metadata"].get("page", "CSV"))
+        print("Text:", result["text"][:250].replace("\n", " "))
+
+    print("\n--- HYBRID TOP 3 ---")
+    hybrid_results = hybrid_search(question, k=3, weight=0.5)
+
+    for i, result in enumerate(hybrid_results, 1):
+        print(f"\nResult {i}")
+        print("Source:", result["metadata"].get("source"))
+        print("RRF Score:", result["rrf_score"])
         print("Text:", result["text"][:250].replace("\n", " "))
