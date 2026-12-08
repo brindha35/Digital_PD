@@ -1,0 +1,29 @@
+CROSS-ENCODER RERANKER EVALUATION
+
+Model:
+cross-encoder/ms-marco-MiniLM-L-6-v2
+
+Retrieval:
+Hybrid Search - Top 20
+
+Reranking:
+Cross-Encoder - Top 5
+
+RESULTS:
+Total Questions: 10
+Average Correct Chunk Rank Before Reranking: 1.5
+Average Correct Chunk Rank After Reranking: 1.0
+Average Extra Latency Per Question: 602.0 ms
+
+Question 5:
+Before Reranking: Rank 2
+After Reranking: Rank 1
+
+Status:
+Cross-Encoder reranking executed successfully.
+
+BI-ENCODER VS CROSS-ENCODER
+
+1. Bi-Encoder converts queries and documents into separate embeddings for fast retrieval.
+2. Cross-Encoder processes the query and document together to calculate a relevance score.
+3. Bi-Encoder is faster for searching large datasets, while Cross-Encoder is more accurate for reranking retrieved results.
