@@ -1,0 +1,4 @@
+variant,faithfulness,answer_relevancy,llm_context_precision_with_reference,context_recall,average_time_seconds,api_cost
+variant_A,,0.5576789666184896,,0.9375,19.818233333333335,₹0 (local Ollama)
+variant_B,,0.6401876984438805,,0.825,26.578533333333333,₹0 (local Ollama)
+variant_C,,0.6782332461967336,,0.9375,29.4481,₹0 (local Ollama)

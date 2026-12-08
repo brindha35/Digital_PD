@@ -1,0 +1,29 @@
+[
+    {
+        "variant": "variant_A",
+        "faithfulness": NaN,
+        "answer_relevancy": 0.5576789666184896,
+        "llm_context_precision_with_reference": NaN,
+        "context_recall": 0.9375,
+        "average_time_seconds": 19.818233333333335,
+        "api_cost": "\u20b90 (local Ollama)"
+    },
+    {
+        "variant": "variant_B",
+        "faithfulness": NaN,
+        "answer_relevancy": 0.6401876984438805,
+        "llm_context_precision_with_reference": NaN,
+        "context_recall": 0.825,
+        "average_time_seconds": 26.578533333333333,
+        "api_cost": "\u20b90 (local Ollama)"
+    },
+    {
+        "variant": "variant_C",
+        "faithfulness": NaN,
+        "answer_relevancy": 0.6782332461967336,
+        "llm_context_precision_with_reference": NaN,
+        "context_recall": 0.9375,
+        "average_time_seconds": 29.4481,
+        "api_cost": "\u20b90 (local Ollama)"
+    }
+]

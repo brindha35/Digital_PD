@@ -1,0 +1,211 @@
+employee_id,name,department,designation,email
+101,Arun,IT,Python Developer,arun@company.com
+102,Priya,HR,HR Manager,priya@company.com
+103,Ravi,Finance,Accountant,ravi@company.com
+104,Divya,IT,Data Analyst,divya@company.com
+105,Karthik,Sales,Sales Executive,karthik@company.com
+106,Meena,HR,Recruiter,meena@company.com
+107,Suresh,IT,Backend Developer,suresh@company.com
+108,Kavya,Finance,Financial Analyst,kavya@company.com
+109,Anand,Sales,Sales Manager,anand@company.com
+110,Nisha,IT,Software Engineer,nisha@company.com
+111,TestUser,IT,Developer,testuser@company.com
+112,Aadhya,HR,HR Executive,aadhya112@company.com
+113,Abinav,Operations,Team Lead,abinav113@company.com
+114,Aishwarya,IT,QA Engineer,aishwarya114@company.com
+115,Ajay,Sales,Account Manager,ajay115@company.com
+116,Akash,Support,Support Engineer,akash116@company.com
+117,Akila,Finance,Payroll Executive,akila117@company.com
+118,Amala,Marketing,Marketing Executive,amala118@company.com
+119,Amar,HR,HR Manager,amar119@company.com
+120,Ananya,Operations,Operations Executive,ananya120@company.com
+121,Anbu,IT,Software Engineer,anbu121@company.com
+122,Anitha,Sales,Sales Executive,anitha122@company.com
+123,Aravind,Support,Service Desk Analyst,aravind123@company.com
+124,Arjun,Finance,Accountant,arjun124@company.com
+125,Ashwin,Marketing,SEO Analyst,ashwin125@company.com
+126,Bala,HR,HR Executive,bala126@company.com
+127,Bhavya,Operations,Team Lead,bhavya127@company.com
+128,Charan,IT,Data Analyst,charan128@company.com
+129,Chitra,Sales,Account Manager,chitra129@company.com
+130,Deepa,Support,Support Engineer,deepa130@company.com
+131,Dinesh,Finance,Payroll Executive,dinesh131@company.com
+132,Ezhil,Marketing,Marketing Executive,ezhil132@company.com
+133,Gautham,HR,HR Manager,gautham133@company.com
+134,Gayathri,Operations,Operations Executive,gayathri134@company.com
+135,Hari,IT,QA Engineer,hari135@company.com
+136,Harini,Sales,Sales Executive,harini136@company.com
+137,Indhu,Support,Service Desk Analyst,indhu137@company.com
+138,Jaya,Finance,Accountant,jaya138@company.com
+139,Janani,Marketing,SEO Analyst,janani139@company.com
+140,Jeeva,HR,HR Executive,jeeva140@company.com
+141,Kamal,Operations,Team Lead,kamal141@company.com
+142,Keerthana,IT,Software Engineer,keerthana142@company.com
+143,Kiran,Sales,Account Manager,kiran143@company.com
+144,Kishore,Support,Support Engineer,kishore144@company.com
+145,Lakshmi,Finance,Payroll Executive,lakshmi145@company.com
+146,Madhavan,Marketing,Marketing Executive,madhavan146@company.com
+147,Malar,HR,HR Manager,malar147@company.com
+148,Mani,Operations,Operations Executive,mani148@company.com
+149,Manoj,IT,Data Analyst,manoj149@company.com
+150,Mohan,Sales,Sales Executive,mohan150@company.com
+151,Monisha,Support,Service Desk Analyst,monisha151@company.com
+152,Murali,Finance,Accountant,murali152@company.com
+153,Nandhini,Marketing,SEO Analyst,nandhini153@company.com
+154,Naveen,HR,HR Executive,naveen154@company.com
+155,Nila,Operations,Team Lead,nila155@company.com
+156,Pavithra,IT,QA Engineer,pavithra156@company.com
+157,Pranav,Sales,Account Manager,pranav157@company.com
+158,Praveen,Support,Support Engineer,praveen158@company.com
+159,Preethi,Finance,Payroll Executive,preethi159@company.com
+160,Rahul,Marketing,Marketing Executive,rahul160@company.com
+161,Rajesh,HR,HR Manager,rajesh161@company.com
+162,Ramya,Operations,Operations Executive,ramya162@company.com
+163,Ranjith,IT,Software Engineer,ranjith163@company.com
+164,Rithika,Sales,Sales Executive,rithika164@company.com
+165,Sanjay,Support,Service Desk Analyst,sanjay165@company.com
+166,Saranya,Finance,Accountant,saranya166@company.com
+167,Shalini,Marketing,SEO Analyst,shalini167@company.com
+168,Shankar,HR,HR Executive,shankar168@company.com
+169,Shreya,Operations,Team Lead,shreya169@company.com
+170,Siva,IT,Data Analyst,siva170@company.com
+171,Sneha,Sales,Account Manager,sneha171@company.com
+172,Soundarya,Support,Support Engineer,soundarya172@company.com
+173,Srikanth,Finance,Payroll Executive,srikanth173@company.com
+174,Subha,Marketing,Marketing Executive,subha174@company.com
+175,Swathi,HR,HR Manager,swathi175@company.com
+176,Tamilselvan,Operations,Operations Executive,tamilselvan176@company.com
+177,Teja,IT,QA Engineer,teja177@company.com
+178,Thenmozhi,Sales,Sales Executive,thenmozhi178@company.com
+179,Uday,Support,Service Desk Analyst,uday179@company.com
+180,Uma,Finance,Accountant,uma180@company.com
+181,Varun,Marketing,SEO Analyst,varun181@company.com
+182,Vasanth,HR,HR Executive,vasanth182@company.com
+183,Vijay,Operations,Team Lead,vijay183@company.com
+184,Vikram,IT,Software Engineer,vikram184@company.com
+185,Yamini,Sales,Account Manager,yamini185@company.com
+186,Aadhya2,Support,Support Engineer,aadhya2186@company.com
+187,Abinav2,Finance,Payroll Executive,abinav2187@company.com
+188,Aishwarya2,Marketing,Marketing Executive,aishwarya2188@company.com
+189,Ajay2,HR,HR Manager,ajay2189@company.com
+190,Akash2,Operations,Operations Executive,akash2190@company.com
+191,Akila2,IT,Data Analyst,akila2191@company.com
+192,Amala2,Sales,Sales Executive,amala2192@company.com
+193,Amar2,Support,Service Desk Analyst,amar2193@company.com
+194,Ananya2,Finance,Accountant,ananya2194@company.com
+195,Anbu2,Marketing,SEO Analyst,anbu2195@company.com
+196,Anitha2,HR,HR Executive,anitha2196@company.com
+197,Aravind2,Operations,Team Lead,aravind2197@company.com
+198,Arjun2,IT,QA Engineer,arjun2198@company.com
+199,Ashwin2,Sales,Account Manager,ashwin2199@company.com
+200,Bala2,Support,Support Engineer,bala2200@company.com
+201,Bhavya2,Finance,Payroll Executive,bhavya2201@company.com
+202,Charan2,Marketing,Marketing Executive,charan2202@company.com
+203,Chitra2,HR,HR Manager,chitra2203@company.com
+204,Deepa2,Operations,Operations Executive,deepa2204@company.com
+205,Dinesh2,IT,Software Engineer,dinesh2205@company.com
+206,Ezhil2,Sales,Sales Executive,ezhil2206@company.com
+207,Gautham2,Support,Service Desk Analyst,gautham2207@company.com
+208,Gayathri2,Finance,Accountant,gayathri2208@company.com
+209,Hari2,Marketing,SEO Analyst,hari2209@company.com
+210,Harini2,HR,HR Executive,harini2210@company.com
+211,Indhu2,Operations,Team Lead,indhu2211@company.com
+212,Jaya2,IT,Data Analyst,jaya2212@company.com
+213,Janani2,Sales,Account Manager,janani2213@company.com
+214,Jeeva2,Support,Support Engineer,jeeva2214@company.com
+215,Kamal2,Finance,Payroll Executive,kamal2215@company.com
+216,Keerthana2,Marketing,Marketing Executive,keerthana2216@company.com
+217,Kiran2,HR,HR Manager,kiran2217@company.com
+218,Kishore2,Operations,Operations Executive,kishore2218@company.com
+219,Lakshmi2,IT,QA Engineer,lakshmi2219@company.com
+220,Madhavan2,Sales,Sales Executive,madhavan2220@company.com
+221,Malar2,Support,Service Desk Analyst,malar2221@company.com
+222,Mani2,Finance,Accountant,mani2222@company.com
+223,Manoj2,Marketing,SEO Analyst,manoj2223@company.com
+224,Mohan2,HR,HR Executive,mohan2224@company.com
+225,Monisha2,Operations,Team Lead,monisha2225@company.com
+226,Murali2,IT,Software Engineer,murali2226@company.com
+227,Nandhini2,Sales,Account Manager,nandhini2227@company.com
+228,Naveen2,Support,Support Engineer,naveen2228@company.com
+229,Nila2,Finance,Payroll Executive,nila2229@company.com
+230,Pavithra2,Marketing,Marketing Executive,pavithra2230@company.com
+231,Pranav2,HR,HR Manager,pranav2231@company.com
+232,Praveen2,Operations,Operations Executive,praveen2232@company.com
+233,Preethi2,IT,Data Analyst,preethi2233@company.com
+234,Rahul2,Sales,Sales Executive,rahul2234@company.com
+235,Rajesh2,Support,Service Desk Analyst,rajesh2235@company.com
+236,Ramya2,Finance,Accountant,ramya2236@company.com
+237,Ranjith2,Marketing,SEO Analyst,ranjith2237@company.com
+238,Rithika2,HR,HR Executive,rithika2238@company.com
+239,Sanjay2,Operations,Team Lead,sanjay2239@company.com
+240,Saranya2,IT,QA Engineer,saranya2240@company.com
+241,Shalini2,Sales,Account Manager,shalini2241@company.com
+242,Shankar2,Support,Support Engineer,shankar2242@company.com
+243,Shreya2,Finance,Payroll Executive,shreya2243@company.com
+244,Siva2,Marketing,Marketing Executive,siva2244@company.com
+245,Sneha2,HR,HR Manager,sneha2245@company.com
+246,Soundarya2,Operations,Operations Executive,soundarya2246@company.com
+247,Srikanth2,IT,Software Engineer,srikanth2247@company.com
+248,Subha2,Sales,Sales Executive,subha2248@company.com
+249,Swathi2,Support,Service Desk Analyst,swathi2249@company.com
+250,Tamilselvan2,Finance,Accountant,tamilselvan2250@company.com
+251,Teja2,Marketing,SEO Analyst,teja2251@company.com
+252,Thenmozhi2,HR,HR Executive,thenmozhi2252@company.com
+253,Uday2,Operations,Team Lead,uday2253@company.com
+254,Uma2,IT,Data Analyst,uma2254@company.com
+255,Varun2,Sales,Account Manager,varun2255@company.com
+256,Vasanth2,Support,Support Engineer,vasanth2256@company.com
+257,Vijay2,Finance,Payroll Executive,vijay2257@company.com
+258,Vikram2,Marketing,Marketing Executive,vikram2258@company.com
+259,Yamini2,HR,HR Manager,yamini2259@company.com
+260,Aadhya3,Operations,Operations Executive,aadhya3260@company.com
+261,Abinav3,IT,QA Engineer,abinav3261@company.com
+262,Aishwarya3,Sales,Sales Executive,aishwarya3262@company.com
+263,Ajay3,Support,Service Desk Analyst,ajay3263@company.com
+264,Akash3,Finance,Accountant,akash3264@company.com
+265,Akila3,Marketing,SEO Analyst,akila3265@company.com
+266,Amala3,HR,HR Executive,amala3266@company.com
+267,Amar3,Operations,Team Lead,amar3267@company.com
+268,Ananya3,IT,Software Engineer,ananya3268@company.com
+269,Anbu3,Sales,Account Manager,anbu3269@company.com
+270,Anitha3,Support,Support Engineer,anitha3270@company.com
+271,Aravind3,Finance,Payroll Executive,aravind3271@company.com
+272,Arjun3,Marketing,Marketing Executive,arjun3272@company.com
+273,Ashwin3,HR,HR Manager,ashwin3273@company.com
+274,Bala3,Operations,Operations Executive,bala3274@company.com
+275,Bhavya3,IT,Data Analyst,bhavya3275@company.com
+276,Charan3,Sales,Sales Executive,charan3276@company.com
+277,Chitra3,Support,Service Desk Analyst,chitra3277@company.com
+278,Deepa3,Finance,Accountant,deepa3278@company.com
+279,Dinesh3,Marketing,SEO Analyst,dinesh3279@company.com
+280,Ezhil3,HR,HR Executive,ezhil3280@company.com
+281,Gautham3,Operations,Team Lead,gautham3281@company.com
+282,Gayathri3,IT,QA Engineer,gayathri3282@company.com
+283,Hari3,Sales,Account Manager,hari3283@company.com
+284,Harini3,Support,Support Engineer,harini3284@company.com
+285,Indhu3,Finance,Payroll Executive,indhu3285@company.com
+286,Jaya3,Marketing,Marketing Executive,jaya3286@company.com
+287,Janani3,HR,HR Manager,janani3287@company.com
+288,Jeeva3,Operations,Operations Executive,jeeva3288@company.com
+289,Kamal3,IT,Software Engineer,kamal3289@company.com
+290,Keerthana3,Sales,Sales Executive,keerthana3290@company.com
+291,Kiran3,Support,Service Desk Analyst,kiran3291@company.com
+292,Kishore3,Finance,Accountant,kishore3292@company.com
+293,Lakshmi3,Marketing,SEO Analyst,lakshmi3293@company.com
+294,Madhavan3,HR,HR Executive,madhavan3294@company.com
+295,Malar3,Operations,Team Lead,malar3295@company.com
+296,Mani3,IT,Data Analyst,mani3296@company.com
+297,Manoj3,Sales,Account Manager,manoj3297@company.com
+298,Mohan3,Support,Support Engineer,mohan3298@company.com
+299,Monisha3,Finance,Payroll Executive,monisha3299@company.com
+300,Murali3,Marketing,Marketing Executive,murali3300@company.com
+301,Nandhini3,HR,HR Manager,nandhini3301@company.com
+302,Naveen3,Operations,Operations Executive,naveen3302@company.com
+303,Nila3,IT,QA Engineer,nila3303@company.com
+304,Pavithra3,Sales,Sales Executive,pavithra3304@company.com
+305,Pranav3,Support,Service Desk Analyst,pranav3305@company.com
+306,Praveen3,Finance,Accountant,praveen3306@company.com
+307,Preethi3,Marketing,SEO Analyst,preethi3307@company.com
+308,Rahul3,HR,HR Executive,rahul3308@company.com
+309,Rajesh3,Operations,Team Lead,rajesh3309@company.com
+310,Ramya3,IT,Software Engineer,ramya3310@company.com

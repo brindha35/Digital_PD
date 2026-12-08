@@ -1,0 +1,154 @@
+
+[
+  {
+    "id": 1,
+    "question": "What is the purpose of the company policy handbook?",
+    "ground_truth": "The handbook provides general guidance on company policies, professional conduct, responsibilities, and business procedures."
+  },
+  {
+    "id": 2,
+    "question": "Who is responsible for coordinating general policy administration?",
+    "ground_truth": "Human Resources coordinates general policy administration. Other departments such as Finance, IT, Security, Operations, and Legal manage specialist procedures."
+  },
+  {
+    "id": 3,
+    "question": "What should employees do if company policy conflicts with applicable law?",
+    "ground_truth": "The applicable legal or contractual requirement takes precedence. Employees should contact Human Resources or Legal for clarification."
+  },
+  {
+    "id": 4,
+    "question": "What are the expectations for professional conduct?",
+    "ground_truth": "Employees are expected to act honestly, respectfully, and responsibly, maintain truthful records, and promptly report errors to their manager."
+  },
+  {
+    "id": 5,
+    "question": "How should employees report harassment or bullying?",
+    "ground_truth": "Employees should report harassment, bullying, or retaliation to Human Resources or an authorized reporting contact. Good-faith reporters are protected against retaliation."
+  },
+  {
+    "id": 6,
+    "question": "What information must accurate attendance records contain?",
+    "ground_truth": "Time records must reflect hours actually worked, approved leave, and authorized adjustments."
+  },
+  {
+    "id": 7,
+    "question": "What should employees do if they arrive late or need to leave early?",
+    "ground_truth": "Employees should notify their manager as soon as reasonably possible about lateness, early departure, or absence."
+  },
+  {
+    "id": 8,
+    "question": "Is remote work an automatic employee entitlement?",
+    "ground_truth": "No. Remote work may be approved depending on job responsibilities, performance, security, equipment, business requirements, and team coverage."
+  },
+  {
+    "id": 9,
+    "question": "How should employees protect company information?",
+    "ground_truth": "Employees should use approved systems, protect passwords, lock screens, restrict access to authorized people, and avoid sharing confidential information without authorization."
+  },
+  {
+    "id": 10,
+    "question": "What should employees do if their account is compromised or a device is lost?",
+    "ground_truth": "Employees should immediately report compromised accounts, lost devices, or suspicious messages to IT."
+  },
+  {
+    "id": 11,
+    "question": "What are the main categories of leave available under the leave policy?",
+    "ground_truth": "The policy describes annual or earned leave, casual leave, sick leave, parental leave, public holidays, bereavement leave, and other authorized absences."
+  },
+  {
+    "id": 12,
+    "question": "How is an employee's annual leave entitlement determined?",
+    "ground_truth": "Annual leave entitlement depends on the employee's employment terms and applicable leave schedule, including the accrual method and any service-based differences."
+  },
+  {
+    "id": 13,
+    "question": "How much advance notice should employees provide for annual leave?",
+    "ground_truth": "Annual leave requests should normally be submitted with reasonable advance notice. The policy does not specify one fixed number of days."
+  },
+  {
+    "id": 14,
+    "question": "What should an employee do when unable to work due to illness?",
+    "ground_truth": "The employee should notify their manager as soon as reasonably possible, preferably before the normal start of the workday, and provide an estimated absence duration if known."
+  },
+  {
+    "id": 15,
+    "question": "Who should receive sensitive medical information related to sick leave?",
+    "ground_truth": "Sensitive medical details should be provided only to the authorized contact and handled confidentially."
+  },
+  {
+    "id": 16,
+    "question": "What information should be included in a leave request?",
+    "ground_truth": "A complete leave request should identify the leave category, requested start and end dates, partial-day details where relevant, and a contact method for urgent operational matters."
+  },
+  {
+    "id": 17,
+    "question": "Does submitting a leave request automatically mean it is approved?",
+    "ground_truth": "No. A request is not approved merely because it has been submitted, entered on a calendar, or discussed informally. Employees should wait for confirmation."
+  },
+  {
+    "id": 18,
+    "question": "What factors should managers consider when reviewing leave requests?",
+    "ground_truth": "Managers should consider employee entitlement, notice provided, team capacity, critical deadlines, planned absences, operational coverage, and applicable legal protections."
+  },
+  {
+    "id": 19,
+    "question": "What should an employee do if an emergency prevents following the normal leave request process?",
+    "ground_truth": "The employee or an appropriate contact should notify the manager as soon as reasonably possible through the agreed phone, message, or emergency reporting channel."
+  },
+  {
+    "id": 20,
+    "question": "How should employees request an extension of approved leave?",
+    "ground_truth": "Employees should contact their manager and Human Resources before the current end date where possible. An extension is not automatically approved and must be confirmed."
+  },
+  {
+    "id": 21,
+    "question": "Who is authorized to make changes to official leave balances?",
+    "ground_truth": "Only authorized Human Resources or payroll personnel may adjust official leave balances. Adjustments must have a reason, supporting record, and appropriate approval."
+  },
+  {
+    "id": 22,
+    "question": "Are unused leave days automatically paid to employees?",
+    "ground_truth": "No. Payment in lieu or encashment is permitted only where applicable law and company rules allow it. Employees should not assume unused leave will automatically be paid."
+  },
+  {
+    "id": 23,
+    "question": "How should employee medical and family-related leave information be protected?",
+    "ground_truth": "Access should be limited to people who need the information for leave administration, payroll, safety, or a lawful employment process. Managers should share only necessary operational details."
+  },
+  {
+    "id": 24,
+    "question": "What should an employee do if they notice an error in their leave record?",
+    "ground_truth": "The employee should raise the discrepancy with Human Resources, identify the dates or transactions involved, and provide supporting details where available."
+  },
+  {
+    "id": 25,
+    "question": "What should employees do before taking unpaid leave?",
+    "ground_truth": "Employees should submit the proposed dates and required information. Human Resources should explain possible effects on salary, benefits, service calculations, and employment terms before finalization."
+  },
+  {
+    "id": 26,
+    "question": "How should managers handle rejected leave requests?",
+    "ground_truth": "Managers should explain the operational reason for refusal and, where possible, suggest alternative dates."
+  },
+  {
+    "id": 27,
+    "question": "What responsibilities do employees have when leaving the organization?",
+    "ground_truth": "Employees should complete handover procedures, return company property, stop using credentials after access ends, and not retain confidential company information for personal use."
+  },
+  {
+    "id": 28,
+    "question": "How should employees report suspected misconduct or policy violations?",
+    "ground_truth": "Employees should report concerns to their manager, Human Resources, Legal, Compliance, or an authorized reporting channel. They should provide factual information and should not investigate the matter themselves."
+  },
+  {
+    "id": 29,
+    "question": "What approval is required for an exception to company policy?",
+    "ground_truth": "A formal exception must be approved in writing by the authorized policy owner or executive with delegated authority. The record should specify the reason, scope, and conditions."
+  },
+  {
+    "id": 30,
+    "question": "What should employees do if they are unsure about a leave policy or entitlement?",
+    "ground_truth": "Employees should ask their manager or Human Resources for clarification and check the applicable local leave schedule, employment terms, and legal requirements."
+  }
+]
+
