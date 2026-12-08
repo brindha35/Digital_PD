@@ -45,3 +45,20 @@ This task compares BM25 keyword-based search and Vector semantic search using en
 ## Conclusion
 
 BM25 and Vector Search have
+## Cross-Encoder Reranker
+
+### Implementation
+- Retrieved top 20 documents using Hybrid Search.
+- Used Cross-Encoder model: `cross-encoder/ms-marco-MiniLM-L-6-v2`.
+- Reranked retrieved documents and selected the top 5 results.
+
+### Evaluation
+- Evaluated using 10 questions.
+- Average rank before reranking: 1.5
+- Average rank after reranking: 1.0
+- Average reranking latency: 602.0 ms
+
+### Bi-Encoder vs Cross-Encoder
+- Bi-Encoder generates separate embeddings for queries and documents.
+- Cross-Encoder evaluates the query and document together.
+- Bi-Encoder is faster for retrieval, while Cross-Encoder improves relevance ranking.
